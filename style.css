@@ -93,3 +93,4 @@ body:has(#movie.on) #bg,body:has(#movie.on) #fx{display:none}
 .dpad button:nth-child(3),.face button:nth-child(3){right:0;top:39px}
 .dpad button:nth-child(4),.face button:nth-child(4){left:39px;bottom:0}
 #tap,#end{z-index:4}
+#ver{opacity:.65;font-size:13px;text-align:center;border-top:1px solid #fff3;padding-top:10px}
