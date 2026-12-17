@@ -8,17 +8,20 @@
 </head>
 <body>
 <div id="bg"></div>
+<div id="lock"><h2>Enter password</h2><input id="pw" type="password" inputmode="numeric" autocomplete="off" aria-label="Password"><button id="unlock">Unlock</button><p id="msg" role="alert"></p></div>
 <canvas id="fx"></canvas>
 <div id="flash"></div>
 <main id="start" class="screen on">
   <h1>GTA VI</h1>
   <p>Welcome to Leonida</p>
-  <button id="play">Play</button>
-  <button id="gear">⚙ Settings</button>
+  <button id="gear" aria-label="Settings">⚙</button>
   <div id="panel" hidden>
     <label><input type="radio" name="mode" value="full" checked> Full screen</label>
     <label><input type="radio" name="mode" value="chrome"> Play in Chrome (no full screen)</label>
+    <label><input type="checkbox" id="joy"> Joystick controller</label>
   </div>
+  <button id="play">Play</button>
+  
 </main>
 
 <section id="load" class="screen">
@@ -38,10 +41,18 @@
 <section id="movie" class="screen">
   <video id="video" src="video/gta6.mp4" playsinline preload="auto"></video>
   <div id="fps" aria-hidden="true">30 FPS</div>
+  <div id="pad" hidden>
+    <button class="sh l">L1</button><button class="sh r">R1</button>
+    <div class="stick ls"><i></i></div>
+    <div class="dpad"><button>▲</button><button>◀</button><button>▶</button><button>▼</button></div>
+    <div class="face"><button>△</button><button>□</button><button>○</button><button>✕</button></div>
+    <div class="stick rs"><i></i></div>
+  </div>
   <button id="tap" hidden>Tap to continue</button>
   <div id="end" hidden><h2>You got trolled 😂</h2><button id="again">Again</button></div>
 </section>
 <script src="script.js"></script>
 <script src="fx.js"></script>
+<script src="pad.js"></script>
 </body>
 </html>

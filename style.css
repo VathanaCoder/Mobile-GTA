@@ -70,3 +70,25 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;box-shadow:ins
 #movie.turned video{width:var(--h);height:var(--w)}
 
 body:has(#movie.on) #bg,body:has(#movie.on) #fx{display:none}
+
+#lock{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#12081ff5}
+#pw{font-size:28px;text-align:center;width:220px;padding:10px;border-radius:12px;border:2px solid #ff3d9a;background:#000;color:#fff}
+#gear{position:absolute;top:14px;right:14px;width:48px;height:48px;padding:0;border-radius:50%;font-size:24px}
+#panel{position:absolute;top:70px;right:14px;z-index:3}
+#pad{position:absolute;inset:0;pointer-events:none;touch-action:none;user-select:none}
+#movie.turned #pad{inset:auto;top:50%;left:50%;width:var(--h);height:var(--w);transform:translate(-50%,-50%) rotate(90deg)}
+#pad button,.stick{position:absolute;pointer-events:auto;touch-action:none}
+#pad button{width:42px;height:42px;padding:0;border-radius:50%;font-size:18px;color:#fff;background:#0007;border:2px solid #fff8}
+#pad button:active{background:#fff6}
+#pad .sh{top:52px;width:70px;border-radius:12px}
+.sh.l{left:20px}.sh.r{right:20px}
+.stick{width:96px;height:96px;border-radius:50%;background:radial-gradient(#0009,#0004);border:2px solid #fff6;bottom:14px}
+.stick i{position:absolute;inset:22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#888,#222 70%);box-shadow:0 5px 10px #000a}
+.ls{left:128px}.rs{right:128px}
+.dpad,.face{position:absolute;bottom:40px;width:120px;height:120px}
+.dpad{left:8px}.face{right:8px}
+.dpad button:nth-child(1),.face button:nth-child(1){left:39px;top:0}
+.dpad button:nth-child(2),.face button:nth-child(2){left:0;top:39px}
+.dpad button:nth-child(3),.face button:nth-child(3){right:0;top:39px}
+.dpad button:nth-child(4),.face button:nth-child(4){left:39px;bottom:0}
+#tap,#end{z-index:4}
