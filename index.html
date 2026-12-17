@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GTA VI Mobile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg"></div>
+<canvas id="fx"></canvas>
+<div id="flash"></div>
+<main id="start" class="screen on">
+  <h1>GTA VI</h1>
+  <p>Welcome to Leonida</p>
+  <button id="play">Play</button>
+  <button id="gear">⚙ Settings</button>
+  <div id="panel" hidden>
+    <label><input type="radio" name="mode" value="full" checked> Full screen</label>
+    <label><input type="radio" name="mode" value="chrome"> Play in Chrome (no full screen)</label>
+  </div>
+</main>
+
+<section id="load" class="screen">
+  <h2>GTA VI</h2>
+  <div class="bar"><i id="fill"></i></div>
+  <div class="row"><i class="spin"></i><span id="status" aria-live="polite">Starting…</span><b id="pct">0%</b></div>
+  <small id="size">0.0 / 118.4 GB</small>
+  <ul id="log"></ul>
+  <p id="tip"></p>
+</section>
+
+<section id="rotate" class="screen">
+  <div class="phone"></div>
+  <h2>Rotate your phone</h2>
+</section>
+
+<section id="movie" class="screen">
+  <video id="video" src="video/gta6.mp4" playsinline preload="auto"></video>
+  <div id="fps" aria-hidden="true">30 FPS</div>
+  <button id="tap" hidden>Tap to continue</button>
+  <div id="end" hidden><h2>You got trolled 😂</h2><button id="again">Again</button></div>
+</section>
+<script src="script.js"></script>
+<script src="fx.js"></script>
+</body>
+</html>
