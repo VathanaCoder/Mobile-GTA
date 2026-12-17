@@ -1,4 +1,5 @@
-*{margin:0;padding:0;box-sizing:border-box}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input{-webkit-user-select:text;user-select:text}
 body{background:#1b1035;color:#fff;font-family:"Arial Narrow",Roboto Condensed,sans-serif;overflow:hidden}
 .screen{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;background:linear-gradient(#2a1458,#b8327d 70%,#ff9a62)}
 .screen.on{display:flex}
